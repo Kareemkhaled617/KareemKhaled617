@@ -1,77 +1,91 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=2500&pause=600&center=true&vCenter=true&width=800&lines=Flutter+Architect+%7C+Mobile+Engineering+Lead;Clean+Architecture+%7C+Scalable+Systems;Real-time+Apps+%7C+Payments+%7C+CI%2FCD;Production+Apps+on+Google+Play+%26+App+Store" />
+  <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=2500&pause=600&center=true&vCenter=true&width=850&lines=Senior+Flutter+Developer+%7C+Mobile+Team+Lead;Clean+Architecture+%7C+Distributed+Systems;Production+Apps+on+Google+Play+%26+App+Store;Cross-Platform+Mobile+%2B+Full-Stack+Web+Experience" />
 </p>
 
 <h1 align="center">Kareem Khaled</h1>
-<h3 align="center">Flutter Architect • Mobile Engineering Lead • 4+ Years Production Experience</h3>
+<h3 align="center">Senior Flutter Developer • Team Leader • 5+ Years Production Experience</h3>
 
 <p align="center">
-  <a href="https://github.com/KareemKhaled617">GitHub</a> •
-  <a href="https://www.linkedin.com/in/kareem-khaled-28581a202/">LinkedIn</a> •
-  <a href="mailto:Kareemkhaled617@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/kareem-khaled-28581a202/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:Kareemkhaled617@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/KareemKhaled617">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 ---
 
-## 🧠 About
-I design and ship **production-grade Flutter applications** with a strong focus on **architecture, performance, and maintainability**.  
-Experienced in delivering cross-platform apps across **e-commerce, food delivery, and education**, including **real-time systems** and **payment integrations**.
+## 🧠 About Me
+I am a **Senior Flutter Developer & Team Leader** with **5+ years of experience** architecting and shipping production-grade mobile applications across **Education, Healthcare/Pharmacy, E-Commerce, and On-Demand Service Marketplaces** in the MENA and European markets.
+
+My core strength lies in **Flutter, Clean Architecture, real-time systems, and high-performance mobile engineering**, complemented by hands-on **Web & Backend (Full-Stack)** experience that enables me to deliver complete, scalable end-to-end software products.
 
 ---
 
-## 🏗 What I’m Strong At (Architect-Level)
-- **Clean Architecture** (feature-first, scalable modules, domain-driven layers)
-- **State Management**: GetX / Bloc / Riverpod (choosing per complexity)
-- **Real-time**: WebSockets, Agora, ZegoCloud (chat/audio/video)
-- **Firebase Suite**: Auth, Firestore, FCM, Analytics, Remote Config
-- **Payments**: Stripe, Apple Pay, Google Pay + regional gateways
-- **CI/CD**: GitHub Actions, Codemagic, Fastlane
-- **Quality**: testing, code reviews, performance profiling
+## 🏗 Core Engineering Strengths
+- **Architecture & Scalability**: Clean Architecture, modular feature-first codebases, Distributed Systems fundamentals
+- **State Management**: BLoC, Riverpod, Provider, and GetX tailored to app complexity
+- **Real-Time & Hardware**: WebSockets, Agora, ZegoCloud (audio/video/chat), Bluetooth/Wi-Fi/USB thermal printers, QR/barcode scanners
+- **Backend & Cloud**: RESTful APIs, GraphQL, Firebase Suite (Auth, Firestore, FCM, Crashlytics), Supabase, Laravel
+- **Payments & Commerce**: Stripe, Apple Pay, Google Pay, PayPal, STC Pay, Tamara, Tabby
+- **DevOps & Quality**: GitHub Actions, Codemagic, Fastlane, automated testing, code reviews, and team leadership
 
 ---
 
 ## 🛠 Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,java,kotlin,swift,git,github,figma,androidstudio,vscode" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,laravel,java,kotlin,swift,sqlite,postgres,git,github,githubactions,figma,androidstudio,vscode" />
 </p>
 
 ---
 
-## ⭐ Featured Projects
-> Pin these repos on your GitHub profile (top 6)
+## 🚀 Live Production Projects
 
-- **flutter-enterprise-boilerplate** → production-ready starter (CI/CD + flavors + env + logging)
-- **flutter-clean-architecture-template** → architecture template (feature-first)
-- **realtime-chat-demo** → WebSockets + offline cache + typing indicators
-- **payments-integration-demo** → Stripe + Apple Pay + Google Pay sample
-- **firebase-starter-kit** → Auth + FCM + analytics + crash handling
-- **ui-components-kit** → reusable widgets + theming system
+### 📱 Mobile Applications (App Store & Google Play)
+| App | Domain & Highlights | Links |
+| :--- | :--- | :--- |
+| **Taseese (تأسيس)** | Leading student educational platform in Saudi Arabia | [App Store](https://apps.apple.com/us/app/taseese-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3/id6477544252) |
+| **Hasty (حصتي)** | Companion teacher app built from the ground up | [App Store](https://apps.apple.com/us/app/%D8%AD%D8%B5%D8%AA%D9%8A/id6760269880) |
+| **Tamam & Tamam Fanni** | Two-sided industrial & technical services marketplace (User & Technician apps) | [User App](https://apps.apple.com/us/app/tamam-%D8%AA%D9%85%D8%A7%D9%85/id6767075858) • [Technician App](https://apps.apple.com/us/app/%D8%AA%D9%85%D8%A7%D9%85-%D9%81%D9%86%D9%8A/id6769899207) |
+| **Syndicate Hub** | Professional networking, training & digital protection platform for pharmacists in Iraq | [App Store](https://apps.apple.com/us/app/syndicate-hub/id6753193979) |
+| **Sitta for Optics** | Specialized eyewear & ophthalmology services app | [App Store](https://apps.apple.com/us/app/%D8%B3%D8%AA%D8%A9-%D9%84%D9%84%D8%A8%D8%B5%D8%B1%D9%8A%D8%A7%D8%AA/id6792764735) |
+| **Wahet Al-Kotob** | Digital bookstore and reading services app | [App Store](https://apps.apple.com/us/app/%D9%88%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D9%83%D8%AA%D8%A8/id6751161552) |
+| **Master PH** | Pharmacy operations & business management app | [App Store](https://apps.apple.com/us/app/master-ph/id6754257686) |
+| **Lak24** | E-commerce & local deals platform for the German market | [Google Play](https://play.google.com/store/apps/details?id=com.msar.lak24) • [App Store](https://apps.apple.com/eg/app/lak24/id6740701421) |
+| **Oreed** | Multi-service on-demand platform for the Kuwaiti market | [Google Play](https://play.google.com/store/apps/details?id=com.tabarak.oreed) |
+| **Arwa / Temb** | AC installation, maintenance & pricing app in Kuwait | [Google Play](https://play.google.com/store/apps/details?id=com.kk.temb) • [App Store](https://apps.apple.com/eg/app/arwa-%D8%A3%D8%B1%D9%88%D9%8A/id6758384073) |
+
+### 🌐 Web & Full-Stack Platforms
+- **[Aura](https://aura.darsly.io)** — Travel community platform connecting content creators and influencers with travelers for curated group trips.
+- **[AutoAtlas](https://autoatlas.thotix.net)** — Interactive automotive encyclopedia featuring 3D vehicle & engine models and detailed mechanical specifications.
 
 ---
 
-## 🧩 Architecture Snapshot
-<img src="https://raw.githubusercontent.com/KareemKhaled617/flutter-clean-architecture-template/main/docs/architecture.png" />
+## 📜 Certifications
+- **Distributed Systems: Building Software for the Real World** — *Educative* (Dec 2026) · [Verify Certificate](https://www.educative.io/verify-certificate/R5UB1JUZLX)
+- **Advanced User Experience Design** — *FWD (Future Work is Digital)*
+- **Flutter Hackathon** — *Orange*
 
 ---
 
 ## 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=KareemKhaled617&show_icons=true&theme=github_dark" height="170"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KareemKhaled617&theme=github-dark" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KareemKhaled617&theme=github_dark" height="170"/>
 </p>
 
 ---
 
 ## 🌍 Open To
-- Remote roles: **Flutter Architect / Mobile Engineering Lead**
-- International contracts & consulting
-- Architecture reviews & scaling mobile codebases
+- **Senior Flutter Developer / Mobile Team Lead** roles (Remote or On-site)
+- **International contracts**, technical consulting, and architecture reviews
+- Scaling production mobile & cross-platform codebases
 
 ---
-
-## 📫 Contact
-📧 Kareemkhaled617@gmail.com  
-💼 https://www.linkedin.com/in/kareem-khaled-28581a202/
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/KareemKhaled617/.github/output/github-contribution-grid-snake.svg" />
